@@ -1,0 +1,12 @@
+migrations/
+├── __init__.py
+├── alembic.ini
+├── env.py
+├── README.md
+├── versions/
+│   ├── 001_initial_database_setup.py
+│   ├── 002_add_predictive_columns.py
+│   ├── 003_add_indexes_performance.py
+│   ├── 004_add_monthly_report_tables.py
+│   └── 005_add_audit_logs.py
+└── script.py.mako
